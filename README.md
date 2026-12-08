@@ -1,6 +1,6 @@
 # abmargir384-cell.github.io
 
-## Title and description
+## Website title and description
 Golf Web Page for TIC II is an educational website with information about the sport of golf: what it is, how to play, its basic rules, the equipment needed, courses and the history of the game.
 
 ## Purpose
@@ -8,3 +8,11 @@ The website helps visitors learn the fundamentals of golf, including how it is p
 
 ## Target audience
 Students and people who are new to golf, especially those with little or no previous knowledge of the sport who want to understand the basics before playing or following it.
+
+## Design decisions
+
+
+## Website link
+
+
+## Credits
