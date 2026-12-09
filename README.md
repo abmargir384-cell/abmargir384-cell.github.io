@@ -20,6 +20,6 @@ I used green colors with different textures, due to the green color of the grass
 The information in the content of the web is mainly from Mistral AI.
 
 Image sources:
-(person playing golf): Brave Search: https://imgs.search.brave.com/L7sTHL3I1hYuCIJEw8hNfnssYKzNu3r1jemD8OUX-qM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90aHVt/Yi53aWtpbWVkaWEu/b3JnL3dpa2lwZWRp/YS9jb21tb25zL3Ro/dW1iLzYvNmUvR29s/ZmVyX3N3aW5nLmpw/Zy8yNTBweC1Hb2xm/ZXJfc3dpbmcuanBn/P3V0bV9zb3VyY2U9/ZW4ud2lraXBlZGlh/Lm9yZyZ1dG1fY2Ft/cGFpZ249cGFyc2Vy/JnV0bV9jb250ZW50/PXRodW1ibmFpbA
-(golf rules): Brave Search: https://imgs.search.brave.com/XQ0qJY8T3AnBJTYnEZVwi2XN2UThjBe1ue7YxYo-KO4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvOTk2/Njg2ODM4L3Bob3Rv/L3J1bGVzLW9mLWdv/bGYuanBnP3M9NjEy/eDYxMiZ3PTAmaz0y/MCZjPXBfTzBsYXJy/N2wzVlpyVGc4bWtm/WjliWjRIWTBuWXp5/TEJnc05qbjhTdmc9
-(Trolley Bag): Brave Search: https://imgs.search.brave.com/8D8pEsams1PbmvU-GTPudygy38JjTK5b5nv3KR3mOsM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NjF6NnUzK3FnS0wu/anBn
+### (person playing golf): Brave Search: https://imgs.search.brave.com/L7sTHL3I1hYuCIJEw8hNfnssYKzNu3r1jemD8OUX-qM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90aHVt/Yi53aWtpbWVkaWEu/b3JnL3dpa2lwZWRp/YS9jb21tb25zL3Ro/dW1iLzYvNmUvR29s/ZmVyX3N3aW5nLmpw/Zy8yNTBweC1Hb2xm/ZXJfc3dpbmcuanBn/P3V0bV9zb3VyY2U9/ZW4ud2lraXBlZGlh/Lm9yZyZ1dG1fY2Ft/cGFpZ249cGFyc2Vy/JnV0bV9jb250ZW50/PXRodW1ibmFpbA
+### (golf rules): Brave Search: https://imgs.search.brave.com/XQ0qJY8T3AnBJTYnEZVwi2XN2UThjBe1ue7YxYo-KO4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvOTk2/Njg2ODM4L3Bob3Rv/L3J1bGVzLW9mLWdv/bGYuanBnP3M9NjEy/eDYxMiZ3PTAmaz0y/MCZjPXBfTzBsYXJy/N2wzVlpyVGc4bWtm/WjliWjRIWTBuWXp5/TEJnc05qbjhTdmc9
+### (Trolley Bag): Brave Search: https://imgs.search.brave.com/8D8pEsams1PbmvU-GTPudygy38JjTK5b5nv3KR3mOsM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NjF6NnUzK3FnS0wu/anBn
