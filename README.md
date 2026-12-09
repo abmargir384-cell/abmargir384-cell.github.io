@@ -10,6 +10,7 @@ The website helps visitors learn the fundamentals of golf, including how it is p
 Students and people who are new to golf, especially those with little or no previous knowledge of the sport who want to understand the basics before playing or following it.
 
 ## Design decisions
+I used green colors with different textures, due to the green color of the grass of the golf courses.
 
 
 ## Website link
