@@ -1,6 +1,6 @@
-# abmargir384-cell.github.io
+# Golf Web Page for TIC II
 
-## Website title and description
+## Website description
 Golf Web Page for TIC II is an educational website with information about the sport of golf: what it is, how to play, its basic rules, the equipment needed, courses and the history of the game.
 
 ## Purpose
@@ -12,6 +12,9 @@ Students and people who are new to golf, especially those with little or no prev
 ## Design decisions
 I used green colors with different textures, due to the green color of the grass of the golf courses.
 I organised the content into clear sections, such as What is golf, How to play, Key rules, Equipment, History and more.
+
+## Website link
+abmargir384-cell.github.io
 
 ## Credits
 The information in the content of the web is mainly from Mistral AI.
