@@ -11,6 +11,7 @@ Students and people who are new to golf, especially those with little or no prev
 
 ## Design decisions
 I used green colors with different textures, due to the green color of the grass of the golf courses.
+I organised the content into clear sections, such as What is golf, How to play, Key rules, Equipment, History and more.
 
 ## Credits
 The information in the content of the web is mainly from Mistral AI.
