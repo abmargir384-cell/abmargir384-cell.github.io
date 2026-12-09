@@ -12,10 +12,6 @@ Students and people who are new to golf, especially those with little or no prev
 ## Design decisions
 I used green colors with different textures, due to the green color of the grass of the golf courses.
 
-
-## Website link
-
-
 ## Credits
 The information in the content of the web is mainly from Mistral AI.
 
